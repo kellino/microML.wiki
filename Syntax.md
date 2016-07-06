@@ -9,7 +9,7 @@ let x = 5
 let fact n = if (zero? n) then 1 else (n * (fact (n-1)))
 ```
 
-Similar to Scheme, there are a number (a small number) of builtin boolean tests ending with ?
+Similar to Scheme, there are a number (a small number) of boolean tests in the standard library ending with ?
 
 ```ml
 zero?
