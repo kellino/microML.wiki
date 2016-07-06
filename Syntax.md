@@ -28,3 +28,33 @@ let len xs = if (xs == []) then 0 else (1 + (len (tail xs)))
 let len xs = if (end? xs) then 0 else (1 + (len (tail xs)))
 ```
 
+microML supports lambda expressions and anonymous functions, with a Haskell-like syntax
+
+```ml
+let inc = \x -> x + 1
+let inc x = x + 1
+
+filter (\x -> x < 3) [1 to 10]
+```
+
+In the last example we can also see the use of ranges in lists. This works on numbers and chars, but does not support infinite lists.
+
+Lists have the same syntax as Miranda and Haskell
+
+```ml
+let xs = ["hello","there"]
+```
+
+Everything in a list **must** be of the same type
+
+```ml
+let xs = ["hello", 'c']   -- this will not pass the typechecker!
+```
+
+## Comments
+
+Line comments are introduced with -- 
+
+Block comments start with (* and finish with *)
+
+Comments can be nested.
