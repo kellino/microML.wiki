@@ -1,5 +1,14 @@
 # Syntax
 
+## Types
+
+microML has a number of basic data types. These are
+
++ Number :: this represents either an integer or a double
++ Char :: a character literal, written as 'c' (single quotation marks)
++ String :: a string literal, written as "hello" (double quotation marks)
++ Boolean :: true and false (written all lower case)
+
 ## Declarations
 
 All declaration must begin with a let
