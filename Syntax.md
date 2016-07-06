@@ -20,11 +20,11 @@ negative?
 end?
 ```
 
-These are surely all self-explanatory, with the possible exception of **end?** 
-
-These are equivalent:
+These ought to be self-explanatory, with the possible exception of *end?*
 
 ```ml
-if (xs == [])
-if (end? xs)
+these are equivalent
+let len xs = if (xs == []) then 0 else (1 + (len (tail xs)))
+let len xs = if (end? xs) then 0 else (1 + (len (tail xs)))
 ```
+
