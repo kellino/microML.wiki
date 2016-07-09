@@ -67,3 +67,18 @@ Line comments are introduced with --
 Block comments start with (* and finish with *)
 
 Comments can be nested.
+
+## Numbers
+
+Externally, microML has one number type, simply called Number (internally this is actually represented as integers and floats). microML also supports binary, octal and hex numbers using a similar syntax to erlang:
+
+```ml
+2#110
+> 6 :: Number
+8#777
+> 511 :: Number
+16#2bbad21
+> 45853985 :: Number
+2#110^16#F  -- upper and lowercase are accepted
+> 470184984576 :: Number
+```
